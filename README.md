@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/banner.svg" alt="Tran Tri Duong Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/refs/heads/main/assets/banner.svg" alt="Tran Tri Duong Banner" width="100%" />
 </div>
 
 <br/>
@@ -78,9 +78,9 @@
   <br/>
   <div align="center">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/breakout-contribution-graph-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/breakout-contribution-graph.svg" />
-      <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/breakout-contribution-graph.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/refs/heads/main/assets/breakout-contribution-graph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/refs/heads/main/assets/breakout-contribution-graph.svg" />
+      <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/refs/heads/main/assets/breakout-contribution-graph.svg" width="100%" />
     </picture>
   </div>
 </details>
@@ -154,5 +154,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/footer.svg" alt="Footer Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/refs/heads/main/assets/footer.svg" alt="Footer Banner" width="100%" />
 </div>
