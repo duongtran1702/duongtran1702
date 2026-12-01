@@ -1,18 +1,20 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Tran%20Tri%20Duong&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Backend%20%26%20Full-Stack%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
-</div>
+<h1 align="center">Hi 👋, I'm Tran Tri Duong</h1>
+
+<h3 align="center">
+  🚀 Software Engineering Student | Backend &amp; Full-Stack | AI Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=0284C7&center=true&vCenter=true&width=680&lines=Welcome+to+my+GitHub+(%40duongtran1702)!;Java+Backend+%26+Spring+Boot+Developer;React+%2B+TypeScript+%7C+Docker+%26+DevOps;Exploring+Applied+AI%2C+LLMs+%26+System+Design" alt="Typing SVG" />
+  <img src="https://i.giphy.com/Ywj2iCO1TOkyQ.webp" width="180" alt="Coding animation" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/duongtran1702">
-    <img src="https://img.shields.io/badge/GitHub-duongtran1702-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-  <a href="mailto:duong170226@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-duong170226%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=0284C7&center=true&vCenter=true&width=720&lines=Welcome+to+my+GitHub+(%40duongtran1702)!;Java+Backend+%26+Spring+Boot+Developer;React+%2B+TypeScript+%7C+Docker+%26+DevOps;Exploring+Applied+AI%2C+LLMs+%26+System+Design" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/duongtran1702"><img src="https://img.shields.io/badge/GitHub-duongtran1702-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="mailto:duong170226@gmail.com"><img src="https://img.shields.io/badge/Gmail-duong170226%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
   <img src="https://komarev.com/ghpvc/?username=duongtran1702&label=Profile+Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -20,9 +22,9 @@
 
 # 👨‍💻 About Me
 
-- 🎓 **Education:** IT Student (**K24 - CNTT1**) passionate about **Software Engineering** & **Applied AI**
+- 🎓 **Education:** IT Student (**K24 - CNTT1**) passionate about **Software Engineering** &amp; **Applied AI**
 - 💻 **Core Focus:** Building **Java (Gradle/Maven)** backends, **React / TypeScript** web apps, and **Docker / Shell** pipelines
-- 🌱 **Currently Learning:** **Spring Boot Microservices**, **LLMs / RAG**, and **Math & System Design for AI**
+- 🌱 **Currently Learning:** **Spring Boot Microservices**, **LLMs / RAG**, and **Math &amp; System Design for AI**
 - 📚 **Interests:** **System Design**, **Clean Architecture**, and **DevOps Automation**
 - ⚡ **Motto:**
 
@@ -120,16 +122,8 @@
 # 📫 Contact Me
 
 <p align="center">
-  <a href="mailto:duong170226@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-duong170226%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/duongtran1702">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20%40duongtran1702-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="mailto:duong170226@gmail.com"><img src="https://img.shields.io/badge/Gmail-duong170226%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/duongtran1702"><img src="https://img.shields.io/badge/GitHub-Follow%20%40duongtran1702-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=100&section=footer" width="100%" />
-</div>
