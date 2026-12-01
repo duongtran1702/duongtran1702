@@ -1,0 +1,46 @@
+<svg width="850" height="90" viewBox="0 0 850 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0C2442" />
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="846" height="86" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="2" y="2" width="846" height="86" rx="14" fill="url(#fBg)" />
+    <path fill="url(#fWave)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,34 Q212,10 425,32 T850,26 L850,90 L0,90 Z;
+                M0,26 Q212,48 425,24 T850,38 L850,90 L0,90 Z;
+                M0,34 Q212,10 425,32 T850,26 L850,90 L0,90 Z" />
+    </path>
+    <circle cx="90" cy="24" r="1.8" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="760" cy="24" r="1.8" fill="#A78BFA">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="425" y="47" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">
+      Thanks for visiting my profile! Keep coding &amp; building awesome things
+    </text>
+    <text x="425" y="69" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12">
+      Code. Learn. Build. Repeat.
+    </text>
+  </g>
+
+  <rect x="2" y="2" width="846" height="86" rx="14" stroke="url(#fBorder)" stroke-width="1.5" stroke-opacity="0.7" />
+</svg>

@@ -1,0 +1,96 @@
+<svg width="850" height="185" viewBox="0 0 850 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0C2442" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.28" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="181" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="846" height="181" rx="16" fill="url(#bgGrad)" />
+
+    <!-- Subtle grid lines -->
+    <g stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="45" x2="850" y2="45" />
+      <line x1="0" y1="90" x2="850" y2="90" />
+      <line x1="0" y1="135" x2="850" y2="135" />
+      <line x1="170" y1="0" x2="170" y2="185" />
+      <line x1="340" y1="0" x2="340" y2="185" />
+      <line x1="510" y1="0" x2="510" y2="185" />
+      <line x1="680" y1="0" x2="680" y2="185" />
+    </g>
+
+    <!-- Animated glowing orbs -->
+    <circle cx="110" cy="55" r="48" fill="#38BDF8" opacity="0.08">
+      <animate attributeName="r" values="42;56;42" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="745" cy="60" r="55" fill="#818CF8" opacity="0.09">
+      <animate attributeName="r" values="50;64;50" dur="7s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Twinkling stars / code particles -->
+    <circle cx="95" cy="115" r="2" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="205" cy="40" r="1.8" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="645" cy="36" r="2" fill="#2DD4BF">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="770" cy="110" r="2.2" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="715" cy="52" r="1.5" fill="#F8FAFC">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated waves at bottom -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,145 Q212,115 425,142 T850,136 L850,185 L0,185 Z;
+                M0,138 Q212,162 425,134 T850,148 L850,185 L0,185 Z;
+                M0,145 Q212,115 425,142 T850,136 L850,185 L0,185 Z" />
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,155 Q212,172 425,150 T850,160 L850,185 L0,185 Z;
+                M0,160 Q212,135 425,160 T850,145 L850,185 L0,185 Z;
+                M0,155 Q212,172 425,150 T850,160 L850,185 L0,185 Z" />
+    </path>
+
+    <!-- Terminal window controls -->
+    <circle cx="26" cy="24" r="5.5" fill="#FF5F56" />
+    <circle cx="44" cy="24" r="5.5" fill="#FFBD2E" />
+    <circle cx="62" cy="24" r="5.5" fill="#27C93F" />
+    <text x="80" y="28" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12">~/duongtran1702 — profile</text>
+
+    <!-- Main title & subtitle -->
+    <text x="425" y="88" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0.5">
+      Hi, I'm Tran Tri Duong (Atmin)
+    </text>
+    <text x="425" y="120" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="15.5" font-weight="600">
+      Software Engineering Student • Backend &amp; Full-Stack • Applied AI
+    </text>
+  </g>
+
+  <rect x="2" y="2" width="846" height="181" rx="16" stroke="url(#borderGrad)" stroke-width="2" stroke-opacity="0.75" />
+</svg>
