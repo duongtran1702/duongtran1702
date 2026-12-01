@@ -1,40 +1,32 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:00F7FF&height=190&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Tran%20Tri%20Duong&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Backend%20%26%20Full-Stack%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Tran%20Tri%20Duong&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Backend%20%26%20Full-Stack%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=00F7FF&center=true&vCenter=true&width=680&lines=Welcome+to+my+GitHub+(%40duongtran1702)!;Java+Backend+%26+Spring+Boot+Developer;React+%2B+TypeScript+%7C+Docker+%26+DevOps;Exploring+Applied+AI%2C+LLMs+%26+System+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=0284C7&center=true&vCenter=true&width=680&lines=Welcome+to+my+GitHub+(%40duongtran1702)!;Java+Backend+%26+Spring+Boot+Developer;React+%2B+TypeScript+%7C+Docker+%26+DevOps;Exploring+Applied+AI%2C+LLMs+%26+System+Design" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/duongtran1702">
-    <img src="https://img.shields.io/badge/GitHub-duongtran1702-0F172A?style=for-the-badge&logo=github&logoColor=00F7FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-duongtran1702-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
   <a href="mailto:duong170226@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-duong170226%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=duongtran1702&label=Profile+Views&color=00B4D8&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=duongtran1702&label=Profile+Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 # 👨‍💻 About Me
 
-```text
-const duongtran1702 = {
-  name: "Trần Trí Dương (Atmin)",
-  role: "IT Student (K24 - CNTT1) | Backend, Full-Stack & AI",
-  focus: ["Java / Spring Boot", "React / TypeScript", "Docker / DevOps", "Applied AI & LLMs"],
-  currentlyExploring: "System Design, Clean Architecture & Top AI Labs Prep",
-  motto: "Code. Learn. Build. Repeat."
-};
-```
+- 🎓 **Education:** IT Student (**K24 - CNTT1**) passionate about **Software Engineering** & **Applied AI**
+- 💻 **Core Focus:** Building **Java (Gradle/Maven)** backends, **React / TypeScript** web apps, and **Docker / Shell** pipelines
+- 🌱 **Currently Learning:** **Spring Boot Microservices**, **LLMs / RAG**, and **Math & System Design for AI**
+- 📚 **Interests:** **System Design**, **Clean Architecture**, and **DevOps Automation**
+- ⚡ **Motto:**
 
-- 🎓 IT Student (**K24 - CNTT1**) passionate about **Backend Engineering**, **Full-Stack Web**, and **AI**
-- 💻 Experienced in building **Java (Gradle/Maven)** backends, **React/TypeScript** frontends, and **Docker/Shell** pipelines
-- 🌱 Currently diving deeper into **Microservices**, **LLMs / RAG**, and **Quantitative AI Foundations**
-- 📚 Interested in **System Design**, **Clean Architecture**, and **DevOps Automation**
-- ⚡ Motto: **"Code. Learn. Build. Repeat."**
+> **"Code. Learn. Build. Repeat."**
 
 ---
 
@@ -64,12 +56,12 @@ const duongtran1702 = {
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=duongtran1702&show_icons=true&theme=tokyonight&title_color=00F7FF&icon_color=00F7FF&hide_border=true&include_all_commits=true" alt="duongtran1702 stats" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=duongtran1702&layout=compact&langs_count=8&theme=tokyonight&title_color=00F7FF&hide_border=true" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=duongtran1702&show_icons=true&theme=tokyonight&title_color=38BDF8&icon_color=38BDF8&hide_border=true&include_all_commits=true" alt="duongtran1702 stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=duongtran1702&layout=compact&langs_count=8&theme=tokyonight&title_color=38BDF8&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=duongtran1702&theme=tokyonight&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=duongtran1702&theme=tokyonight&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -77,7 +69,7 @@ const duongtran1702 = {
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00F7FF/duongtran1702" alt="duongtran1702's Github chart" width="100%" />
+  <img src="https://ghchart.rshah.org/0284C7/duongtran1702" alt="duongtran1702's Github chart" width="100%" />
 </p>
 
 ---
@@ -87,38 +79,38 @@ const duongtran1702 = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/duongtran1702/vinai">AI Thực Chiến Arena</a></h3>
-      <p><b>Stack:</b> <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>KaTeX</code> · <code>AI API</code></p>
-      <p>Interactive AI preparation hub for VinAI &amp; Top AI Labs exams featuring math modules, AI question generator, AI grader, and timed mock exams.</p>
+      <a href="https://github.com/duongtran1702/vinai"><b>🧠 AI Thực Chiến Arena</b></a><br/>
+      <sub><code>React 19</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>KaTeX</code> · <code>AI API</code></sub><br/><br/>
+      Interactive AI preparation hub for VinAI &amp; Top AI Labs exams with math formulas, AI question generator, AI grader, and timed mock exams.
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/duongtran1702/HN_KS24_CNTT1_DB_BE_DanhGiaNangLuc">Competency Assessment Backend</a></h3>
-      <p><b>Stack:</b> <code>Java</code> · <code>Gradle</code> · <code>SQL</code></p>
-      <p>Backend services and relational database architecture for the HN_KS24_CNTT1 competency assessment system.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/duongtran1702/K24_CNTT1_Frontend_DanhGiaNangLuc">Competency Assessment Frontend</a></h3>
-      <p><b>Stack:</b> <code>JavaScript</code> · <code>Vite</code> · <code>Mock API</code></p>
-      <p>Interactive web client for online competency testing and assessment workflows.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/duongtran1702/LT_DGNL_BE">LT_DGNL Full-Stack (BE &amp; FE)</a></h3>
-      <p><b>Stack:</b> <code>Java</code> · <code>Maven</code> · <code>SQL</code> · <code>JavaScript</code></p>
-      <p>Practice backend &amp; admin frontend (<a href="https://github.com/duongtran1702/LT_DGNL_FE"><code>LT_DGNL_FE</code></a>) for system architecture and management modules.</p>
+      <a href="https://github.com/duongtran1702/HN_KS24_CNTT1_DB_BE_DanhGiaNangLuc"><b>⚙️ Competency Assessment Backend</b></a><br/>
+      <sub><code>Java</code> · <code>Gradle</code> · <code>SQL</code></sub><br/><br/>
+      Backend services and relational database architecture for the HN_KS24_CNTT1 competency assessment system.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐳 <a href="https://github.com/duongtran1702/devops_final_de002_trantriduong">DevOps Deployment Pipeline</a></h3>
-      <p><b>Stack:</b> <code>Java</code> · <code>Docker</code> · <code>Shell</code></p>
-      <p>Containerized application setup, automation scripts, and end-to-end deployment workflow.</p>
+      <a href="https://github.com/duongtran1702/K24_CNTT1_Frontend_DanhGiaNangLuc"><b>🎨 Competency Assessment Frontend</b></a><br/>
+      <sub><code>JavaScript</code> · <code>Vite</code> · <code>Mock API</code></sub><br/><br/>
+      Interactive web client for online competency testing and assessment workflows.
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/duongtran1702/chat_real_time">Real-Time Chat &amp; Config Server</a></h3>
-      <p><b>Stack:</b> <code>Python</code> · <code>Java Microservices</code></p>
-      <p>Real-time messaging app in Python paired with <a href="https://github.com/duongtran1702/config-server-ecommerce"><code>config-server-ecommerce</code></a> for centralized config management.</p>
+      <a href="https://github.com/duongtran1702/LT_DGNL_BE"><b>🧩 LT_DGNL Full-Stack (BE &amp; FE)</b></a><br/>
+      <sub><code>Java</code> · <code>Maven</code> · <code>SQL</code> · <code>JavaScript</code></sub><br/><br/>
+      Practice backend &amp; admin frontend (<a href="https://github.com/duongtran1702/LT_DGNL_FE"><code>LT_DGNL_FE</code></a>) for system architecture and management modules.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/duongtran1702/devops_final_de002_trantriduong"><b>🐳 DevOps Deployment Pipeline</b></a><br/>
+      <sub><code>Java</code> · <code>Docker</code> · <code>Shell</code></sub><br/><br/>
+      Containerized application setup, automation scripts, and end-to-end deployment workflow.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/duongtran1702/chat_real_time"><b>💬 Real-Time Chat &amp; Config Server</b></a><br/>
+      <sub><code>Python</code> · <code>Java Microservices</code></sub><br/><br/>
+      Real-time messaging app in Python paired with <a href="https://github.com/duongtran1702/config-server-ecommerce"><code>config-server-ecommerce</code></a> for centralized config management.
     </td>
   </tr>
 </table>
@@ -139,5 +131,5 @@ const duongtran1702 = {
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:1E293B,100:0F172A&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=100&section=footer" width="100%" />
 </div>
