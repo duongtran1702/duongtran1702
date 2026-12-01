@@ -5,7 +5,9 @@
 </h3>
 
 <p align="center">
-  <img src="https://i.giphy.com/Ywj2iCO1TOkyQ.webp" width="180" alt="Coding animation" />
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" height="150" alt="Developer coding" />&nbsp;&nbsp;
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="150" alt="Programming screen" />&nbsp;&nbsp;
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" height="150" alt="Code workflow" />
 </p>
 
 <p align="center">
