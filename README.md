@@ -22,18 +22,6 @@
 
 ---
 
-# 👨‍💻 About Me
-
-- 🎓 **Education:** IT Student (**K24 - CNTT1**) passionate about **Software Engineering** &amp; **Applied AI**
-- 💻 **Core Focus:** Building **Java (Gradle/Maven)** backends, **React / TypeScript** web apps, and **Docker / Shell** pipelines
-- 🌱 **Currently Learning:** **Spring Boot Microservices**, **LLMs / RAG**, and **Math &amp; System Design for AI**
-- 📚 **Interests:** **System Design**, **Clean Architecture**, and **DevOps Automation**
-- ⚡ **Motto:**
-
-> **"Code. Learn. Build. Repeat."**
-
----
-
 # 🚀 Tech Stack
 
 <div align="center">
@@ -70,11 +58,15 @@
 
 ---
 
-# 📈 Contribution Graph
+# 🕹️ Contribution Graph
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/0284C7/duongtran1702" alt="duongtran1702's Github chart" width="100%" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/duongtran1702/duongtran1702/main/assets/pacman-contribution-graph.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
